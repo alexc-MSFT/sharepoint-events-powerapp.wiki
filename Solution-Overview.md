@@ -8,4 +8,8 @@ The solution contains the following components:
 * 'Email Event Attendees' Power Automate flow - Sends an email to all attendees of an event (triggered from the Power App). 
 * SharePoint Lists - 'Events', 'Event Images' and 'Event Attendees' (created using a PnP template). 
 
+## Viewing and registering for Events
+
+From the main screen of the app users can view upcoming events, events they have registered for and past events. Clicking on an event tile displays further details about the event including the full description. Users can register for events by clicking the 'Register' buttons.
+
 
