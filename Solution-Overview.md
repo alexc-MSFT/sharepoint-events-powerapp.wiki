@@ -3,6 +3,6 @@ This solution was created to mimic the out of the box SharePoint modern Events W
 The solution contains the following components:
 
 * Canvas Power App ('Event Registration')
-* Event Registration Power Automate flow - Registers/unregisters users from events and creates appointments in Outlook calendars.
-* Upload event image Power Automate flow - Uploads images for events into a SharePoint document library ('Event Images') when an admin creates an event.
-* Email Event Attendees Power Automate flow - Sends an email to all attendees of an event (triggered from the Power App). 
+* 'Event Registration' Power Automate flow - Registers/unregisters users from events and creates appointments in Outlook calendars.
+* 'Upload event image' Power Automate flow - Uploads images for events into a SharePoint document library ('Event Images') when an admin creates an event.
+* 'Email Event Attendees' Power Automate flow - Sends an email to all attendees of an event (triggered from the Power App). 
