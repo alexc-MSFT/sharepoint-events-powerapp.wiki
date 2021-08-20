@@ -10,9 +10,9 @@ The solution contains the following components:
 
 ## Viewing and registering for Events
 
-From the main screen of the app users can view upcoming events, events they have registered for and past events. Clicking on an event tile displays further details about the event including the full description. Users can register for events by clicking the 'Register' buttons.
+From the main screen of the app users can view upcoming events, events they have registered for and past events. Clicking on an event tile displays further details about the event including the full description. Users can register for events by clicking the 'Register' buttons. This triggers the 'Event Registration' flow which creates an item in the 'Event Attendees' SharePoint list and creates an event in the users' Outlook Calendar.
 
-Once a user has registered for an event, the appropriate event is added into their Outlook calendar by the 'Event Registration' flow. 
+Once a user has registered for an event, a checkmark appears next to the event to show they are registered.   
 
 A user can unregister for an event by clicking the 'Unregister' button, this will remove the event from their Outlook calendar. 
 
