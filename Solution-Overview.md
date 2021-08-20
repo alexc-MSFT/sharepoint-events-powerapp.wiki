@@ -20,7 +20,9 @@ Users can use the tabs at the top to their events and past events.
 
 ## Admin Functionality
 
+Users that are members of the admins group
+
 ### Creating Events
 
-
+Admins can create events
 
