@@ -14,5 +14,13 @@ From the main screen of the app users can view upcoming events, events they have
 
 Once a user has registered for an event, a checkmark appears next to the event to show they are registered.   
 
-A user can unregister for an event by clicking the 'Unregister' button, this will remove the event from their Outlook calendar. 
+A user can unregister for an event by clicking the 'Unregister' button, this will remove the event from their Outlook calendar by executing the same Power Automate Flow.
+
+Users can use the tabs at the top to their events and past events.
+
+## Admin Functionality
+
+### Creating Events
+
+
 
