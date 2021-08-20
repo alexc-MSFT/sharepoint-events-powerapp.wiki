@@ -6,3 +6,6 @@ The solution contains the following components:
 * 'Event Registration' Power Automate flow - Registers/unregisters users from events and creates appointments in Outlook calendars.
 * 'Upload event image' Power Automate flow - Uploads images for events into a SharePoint document library ('Event Images') when an admin creates an event.
 * 'Email Event Attendees' Power Automate flow - Sends an email to all attendees of an event (triggered from the Power App). 
+* SharePoint Lists - 'Events', 'Event Images' and 'Event Attendees' (created using a PnP template). 
+
+
