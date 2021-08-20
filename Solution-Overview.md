@@ -12,4 +12,7 @@ The solution contains the following components:
 
 From the main screen of the app users can view upcoming events, events they have registered for and past events. Clicking on an event tile displays further details about the event including the full description. Users can register for events by clicking the 'Register' buttons.
 
+Once a user has registered for an event, the appropriate event is added into their Outlook calendar by the 'Event Registration' flow. 
+
+A user can unregister for an event by clicking the 'Unregister' button, this will remove the event from their Outlook calendar. 
 
