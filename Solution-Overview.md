@@ -26,6 +26,8 @@ Users can use the tabs at the top to their events and past events.
 
 Users that are members of the admins group (security group in your tenant) which you have defined in the OnStart event of the app, will see the admin tile. 
 
+[[/Images/admin-tile.png|Admin tile]]
+
 _Note - There is a 'Settings' option in the admin menu. This simply navigates back to the main screen now and has not been implemented yet. _
 
 Admins can carry out the following tasks:
@@ -35,15 +37,21 @@ Admins can carry out the following tasks:
 * View event attendees
 * Email event attendees
 
+[[/Images/admin-screen.png|Admin screen]]
+
 ### Creating Events
 
 Admins can create events by clicking the 'Create event' option in the admin menu. Simply fill out the form, add an optional image and click 'Save'. It's worth noting that in addition to creating the event as a list item in the SharePoint list, this also triggers the 'Upload event image' to upload the image to the SharePoint site and edit the list item to link to item. It's also worth noting that it can take time for the image to appear in the app as the flow uploads the image in the background so occasionally it is necessary to click refresh. 
 
 I think the app could benefit from a timer being added to automatically refresh - one for later hopefully!
 
+[[/Images/createevent-screen.png|Creating an event]]
+
 ### Editing/Deleting Events
 
 From the 'Manage events' screen, admins can delete and edit events using the icons provided. They can also view the attendees of an event by clicking the people icon.
+
+[[/Images/manageevents-screen.png|Manage events]]
 
 ### View/Email attendees
 
