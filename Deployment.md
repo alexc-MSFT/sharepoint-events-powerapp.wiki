@@ -1,6 +1,9 @@
 # Deploying the solution
 
-_Note - These deployment steps are high level and assume a good level of knowledge of the Power Platform and how to run PnP PowerShell._
+_Note - These deployment steps are high level and assume a proficient level of knowledge of the Power Platform and how to run PnP PowerShell. It also assumes you have PnP PowerShell installed on your machine. If you don't, simply run the following command from a PowerShell prompt. - 
+
+`Install-Module PnP.PowerShell`
+_
 
 1. Create a SharePoint site OR use an existing site to store the lists (you may already have an existing site e.g. your Intranet that you wish to use).
 2. Connect to your site using PnP PowerShell - 
