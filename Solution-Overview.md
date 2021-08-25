@@ -12,7 +12,11 @@ The solution contains the following components:
 
 From the main screen of the app users can view upcoming events, events they have registered for and past events. Clicking on an event tile displays further details about the event including the full description. Users can register for events by clicking the 'Register' buttons. This triggers the 'Event Registration' flow which creates an item in the 'Event Attendees' SharePoint list and creates an event in the users' Outlook Calendar.
 
+[[/Images/register-event.png|Registering for an event]]
+
 Once a user has registered for an event, a checkmark appears next to the event to show they are registered.   
+
+[[/Images/registered-event.png|Registered for an event]]
 
 A user can unregister for an event by clicking the 'Unregister' button, this will remove the event from their Outlook calendar by executing the same Power Automate Flow.
 
