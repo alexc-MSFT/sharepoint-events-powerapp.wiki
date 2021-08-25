@@ -11,7 +11,7 @@ _Note - These deployment steps are high level and assume a proficient level of k
 
 3. Run the following PnP PowerShell cmdlet to apply the provisioning template - 
 
-`Apply-PnPSiteTemplate -Path "Pathtothetemplatefile" -ClearNavigation` 
+`Invoke-PnPSiteTemplate -Path "Pathtothetemplatefile" -ClearNavigation` 
 
 Replace 'pathtothetemplatefile' with the local path to the template XML file e.g. "C:\users\johndoe\desktop\sitetemplate.xml"
 
