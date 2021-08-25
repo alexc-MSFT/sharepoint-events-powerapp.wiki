@@ -24,7 +24,7 @@ Users that are members of the admins group (security group in your tenant) which
 
 _Note - There is a 'Settings' option in the admin menu. This simply navigates back to the main screen now and has not been implemented yet. _
 
-Admins can carry out the following tasks - 
+Admins can carry out the following tasks:
 
 * Create events
 * Delete/edit events
@@ -45,6 +45,15 @@ From the 'Manage events' screen, admins can delete and edit events using the ico
 
 When viewing the attendees for an event, admins can email the attendees by clicking the email icon or print a list of the attendees using the print icon. Emailing attendees triggers the 'Email event attendees' flow. Printing attendees uses a dedicated print attendees screen and the new Print() function in Power Apps.
 
+## SharePoint Site
+
+The solution uses SharePoint lists, mainly because it was designed to be embedded within a SharePoint page. In the future I may create a version that uses Dataverse or Dataverse for Teams. 
+
+The following lists are used:
+
+* Events - Contains the events. Note - this is **not** a calendar list as Power Apps does not work with calendar lists.
+* Event Images - Document library storing the event images. Event list items link to these images.
+* Event Attendees - Stores attendees for each event. The attendee is stored in a 'Person or Group' column and there is a column to store the EventID (Id of the list item in the Events list). There is also a column called 'Attendee Event ID' which stores the unique Id of the event in the users' Outlook calendar. This is stored so we can retrieve it later when unregistering from an event.
 
 
 
