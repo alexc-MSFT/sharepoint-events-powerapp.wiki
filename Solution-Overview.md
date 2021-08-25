@@ -57,6 +57,12 @@ From the 'Manage events' screen, admins can delete and edit events using the ico
 
 When viewing the attendees for an event, admins can email the attendees by clicking the email icon or print a list of the attendees using the print icon. Emailing attendees triggers the 'Email event attendees' flow. Printing attendees uses a dedicated print attendees screen and the new Print() function in Power Apps.
 
+[[/Images/viewattendees-screen.png|View attendees]]
+
+[[/Images/email-attendees.png|Email attendees]]
+
+[[/Images/printattendees-screen.png|Print attendees]]
+
 ## SharePoint Site
 
 The solution uses SharePoint lists, mainly because it was designed to be embedded within a SharePoint page. In the future I may create a version that uses Dataverse or Dataverse for Teams. 
