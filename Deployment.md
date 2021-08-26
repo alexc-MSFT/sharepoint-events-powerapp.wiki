@@ -23,7 +23,7 @@ Replace 'pathtothetemplatefile' with the local path to the template XML file e.g
 
 6. Edit the Power App and update the data sources - you will need to remove the 3 lists from the data sources pane and re-add them. They may appear that they are pointing correctly but they will be pointing at the tenant the app was exported from. Simply remove them, point to your SharePoint site and add the 3 lists again.
 
-7. Edit the flows - You will need to edit **each flow** and update the SharePoint actions to point at your SharePoint site and lists. I am assuming that you have the knowledge to know how to do this. In the future I will look to add variables to make this process easier. Each flow has SharePoint actions in it so make sure you edit each one.
+7. Edit the flows - You will need to edit **each flow**. Update the value of the 'Events Site URL' variable to the URL of your SharePoint site. 
 
 8. Edit the Power App and update the admins group - Open the Power App in edit mode and locate the 'OnStart' function. Update the following code, replacing the GUID with the Id of your security group - 
 
