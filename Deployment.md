@@ -4,6 +4,8 @@ _Note - These deployment steps are high level and assume a proficient level of k
 
 `Install-Module PnP.PowerShell`
 
+_If you have an existing list in your SharePoint site named 'Events', please delete this list or the template application will fail. The name of the list used in this solution is also called 'Events'._
+
 1. Create a SharePoint site OR use an existing site to store the lists (you may already have an existing site e.g. your Intranet that you wish to use).
 2. Connect to your site using PnP PowerShell - 
 
